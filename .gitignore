@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+*.log.*
+app.log*
+
+# Conversation logs (contains user data)
+conversation_logs/
+
+# SSL Certificates (sensitive)
+certs/
+*.pem
+*.key
+*.crt
+
+# Local config files with secrets
+config.yaml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files (optional, uncomment if needed)
+# test_*.py

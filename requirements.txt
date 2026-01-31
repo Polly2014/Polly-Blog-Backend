@@ -1,0 +1,19 @@
+# Web 框架和服务器
+fastapi>=0.68.0
+uvicorn[standard]>=0.15.0
+
+# 数据验证和设置
+pydantic>=1.8.0
+pydantic-settings>=2.0.0
+
+# HTTP 客户端
+aiohttp>=3.8.0
+
+# 安全相关
+python-jose[cryptography]>=3.3.0
+python-multipart>=0.0.5
+python-dotenv>=0.19.0
+fastapi-limiter>=0.1.5
+
+# 日志和监控
+loguru>=0.6.0
